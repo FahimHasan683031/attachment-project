@@ -1,0 +1,66 @@
+[
+    {
+        "name": "হোম",
+        "href": "/"
+    },
+    {
+        "name": "আমাদের সম্পর্কে",
+        "href": "/about",
+        "submenu": [
+            {
+                "name": "ইতিহাস",
+                "href": "/about#history"
+            },
+            {
+                "name": "লক্ষ্য ও উদ্দেশ্য",
+                "href": "/about#mission"
+            },
+            {
+                "name": "সিটিজেন চার্টার",
+                "href": "/about#charter"
+            }
+        ]
+    },
+    {
+        "name": "কারিকুলাম",
+        "href": "#"
+    },
+    {
+        "name": "বিভাগসমূহ",
+        "href": "#",
+        "submenu": [
+            {
+                "name": "কম্পিউটার টেকনোলজি",
+                "href": "/departments/computer"
+            },
+            {
+                "name": "সিভিল টেকনোলজি",
+                "href": "/departments/civil"
+            },
+            {
+                "name": "ইলেকট্রিক্যাল টেকনোলজি",
+                "href": "/departments/electrical"
+            },
+            {
+                "name": "মেকানিক্যাল টেকনোলজি",
+                "href": "/departments/mechanical"
+            },
+            {
+                "name": "পাওয়ার টেকনোলজি",
+                "href": "/departments/power"
+            },
+            {
+                "name": "আর্কিটেকচার টেকনোলজি",
+                "href": "/departments/architecture"
+            }
+        ]
+    },
+    {
+        "name": "ই-সেবা",
+        "href": "#"
+    },
+    {
+        "name": "যোগাযোগ",
+        "href": "#"
+    }
+]
